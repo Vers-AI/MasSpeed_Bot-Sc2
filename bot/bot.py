@@ -11,7 +11,7 @@ from sc2.units import Units
 
 
 class CompetitiveBot(BotAI):
-    NAME: str = "SoO_Bot"
+    NAME: str = "MasSpeed"
     """This bot's name"""
 
     RACE: Race = Race.Zerg
